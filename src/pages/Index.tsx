@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import jarvisLogo from "@/assets/jarvis-logo.png";
 
 declare global {
   namespace JSX {
@@ -44,6 +45,15 @@ const Index = () => {
       {/* Main Content */}
       <div className="flex-1 w-full max-w-4xl flex items-center justify-center">
         <div className="text-center space-y-6">
+          {/* Logo */}
+          <div className="flex justify-center mb-8 animate-pulse-glow">
+            <img 
+              src={jarvisLogo} 
+              alt="Jarvis AI Logo" 
+              className="w-48 h-48 object-contain drop-shadow-[0_0_40px_rgba(34,211,238,0.6)]"
+            />
+          </div>
+          
           <p className="text-muted-foreground text-lg mb-8">
             Click the button below to start speaking with Jarvis
           </p>
